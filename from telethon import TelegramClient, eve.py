@@ -1,4 +1,3 @@
-import telethon
 from telethon import TelegramClient, events
 from telethon.errors import ChatAdminRequiredError, FloodWaitError
 import asyncio
